@@ -1,7 +1,7 @@
 import type { Product } from '@/types';
 
 /**
- * Threadsmith · Drop 01 (not open yet)
+ * Mr Parrot · Drop 01 (not open yet)
  *
  * The first drop's three designs, shown as concept images while the real
  * samples are being made. Browse-only: no prices, no orders, no payments.

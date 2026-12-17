@@ -1,7 +1,8 @@
-# Threadsmith
+# Mr Parrot
 
-Premium oversized streetwear from Chennai, India. Heavy combed cotton tees
-with wash-fast prints and real embroidery.
+Premium oversized streetwear from Chennai, India, at [mrparrot.in](https://mrparrot.in).
+Heavyweight black tees with a frayed cream patch, red thread, and embroidered
+quotes.
 
 **Status: pre-launch.** The site is a browse-only brand shell showing Drop 01,
 the first drop's three designs (Smoke, Panther, David), as labelled concept

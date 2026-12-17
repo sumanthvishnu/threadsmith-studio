@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Mr Parrot">
+  <rect width="32" height="32" rx="6" fill="#0a0a0a"/>
+  <path fill="#f4efe6" d="M4.6 23.4V8.6h2.7l2.7 7.4 2.7-7.4h2.7v14.8h-2.3v-9.2l-2.2 6h-1.8l-2.2-6v9.2H4.6z"/>
+  <path fill="#f4efe6" fill-rule="evenodd" d="M17.2 23.4V8.6h5.2c3 0 4.9 1.7 4.9 4.4 0 2.7-1.9 4.4-4.9 4.4h-2.9v6zm2.3-7.8h2.7c1.6 0 2.5-.8 2.5-2s-.9-2-2.5-2h-2.7v4z"/>
+</svg>

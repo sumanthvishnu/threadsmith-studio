@@ -1,0 +1,19 @@
+{
+  "name": "Mr Parrot",
+  "short_name": "Mr Parrot",
+  "description": "Premium oversized streetwear from Chennai. Heavyweight black tees with a frayed cream patch, red thread, and embroidered quotes.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

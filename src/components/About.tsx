@@ -29,10 +29,10 @@ export function About() {
       <section className="py-20 bg-neutral-950 text-white">
         <div className="container mx-auto px-4 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 tracking-tight">
-            About Threadsmith
+            About Mr Parrot
           </h1>
           <p className="text-xl text-neutral-400 max-w-2xl mx-auto">
-            A heavy-tee studio from Chennai, built by one founder who got tired
+            A heavy-tee label from Chennai, built by one founder who got tired
             of thin, disposable t-shirts.
           </p>
         </div>
@@ -44,19 +44,19 @@ export function About() {
           <h2 className="text-3xl font-bold text-gray-900 mb-8">The story</h2>
           <div className="space-y-6 text-gray-600 leading-relaxed">
             <p>
-              Threadsmith started with a simple complaint: most tees look good
+              Mr Parrot started with a simple complaint: most tees look good
               for three washes and then give up. The collar sags, the print
               cracks, the fabric twists. Premium versions exist, but usually at
               prices that make a t-shirt feel like a luxury purchase.
             </p>
             <p>
               So the plan is narrow on purpose. Black, oversized, drop-shoulder
-              tees on heavy combed cotton. Strong graphics applied as wash-fast
-              prints. Real embroidery where a mark deserves thread instead of
-              ink. Unisex fits, made to be worn hard.
+              tees in heavyweight cotton. A frayed cream patch on every piece,
+              red thread through it, and a short quote on the patch.
+              Unisex fits, made to be worn hard.
             </p>
             <p>
-              Threadsmith is a Chennai-based founder brand. We are sampling
+              Mr Parrot is a Chennai-based founder brand. We are sampling
               cloth and decoration with garment manufacturers right now, and
               the first drop opens only when the quality is right. Until then,
               this site shows honest concept images, nothing more.
