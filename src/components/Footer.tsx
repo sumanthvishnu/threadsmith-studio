@@ -11,13 +11,14 @@ export function Footer({ onNavigate }: FooterProps) {
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 bg-white rounded-lg flex items-center justify-center">
-                <span className="text-neutral-950 text-sm font-bold tracking-tight">TS</span>
+                <span className="text-neutral-950 text-sm font-bold tracking-tight">MP</span>
               </div>
-              <span className="text-xl font-bold text-white tracking-tight">Threadsmith</span>
+              <span className="text-xl font-bold text-white tracking-tight">Mr Parrot</span>
             </div>
             <p className="text-neutral-500 max-w-sm">
-              Premium oversized streetwear from Chennai, India. Heavy cotton,
-              wash-fast prints, real embroidery. First drop in development.
+              Premium oversized streetwear from Chennai, India. Heavyweight
+              black tees, a frayed cream patch, red thread, embroidered quotes.
+              First drop in development.
             </p>
           </div>
 
@@ -48,7 +49,7 @@ export function Footer({ onNavigate }: FooterProps) {
           <div>
             <h4 className="text-white font-semibold mb-4">Honest status</h4>
             <p className="text-sm text-neutral-500">
-              Threadsmith is pre-launch. Product images on this site are
+              Mr Parrot is pre-launch. Product images on this site are
               concept renders, and the drop is not open yet. No orders, no
               payments.
             </p>
@@ -57,7 +58,7 @@ export function Footer({ onNavigate }: FooterProps) {
 
         <div className="border-t border-neutral-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-neutral-500">
-            © 2026 Threadsmith. All rights reserved.
+            © 2026 Mr Parrot. All rights reserved.
           </p>
           <p className="text-sm text-neutral-500">Chennai, India</p>
         </div>

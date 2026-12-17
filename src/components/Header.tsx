@@ -25,10 +25,10 @@ export function Header({ onNavigate, currentPage }: HeaderProps) {
           className="flex items-center gap-2 hover:opacity-80 transition-opacity"
         >
           <div className="w-8 h-8 bg-neutral-950 rounded-lg flex items-center justify-center">
-            <span className="text-white text-sm font-bold tracking-tight">TS</span>
+            <span className="text-white text-sm font-bold tracking-tight">MP</span>
           </div>
           <span className="text-xl font-bold text-neutral-950 tracking-tight">
-            Threadsmith
+            Mr Parrot
           </span>
         </button>
 

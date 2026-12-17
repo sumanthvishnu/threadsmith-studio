@@ -10,7 +10,7 @@ export function Hero({ onShopNow, onAbout }: HeroProps) {
   const features = [
     { icon: Shirt, text: 'Oversized drop-shoulder fit' },
     { icon: Layers, text: 'About 260 GSM heavy cotton' },
-    { icon: PenTool, text: 'Print and embroidery' },
+    { icon: PenTool, text: 'Frayed patch, red thread' },
   ];
 
   return (
@@ -29,10 +29,10 @@ export function Hero({ onShopNow, onAbout }: HeroProps) {
 
           {/* Subheadline */}
           <p className="text-lg md:text-xl text-neutral-400 mb-8 max-w-2xl mx-auto">
-            Threadsmith is a premium oversized streetwear label from Chennai.
-            Dense combed cotton, drop-shoulder fits, wash-fast prints and real
-            embroidery. The first drop's designs are shown here as honest
-            concept images while the samples are being made.
+            Mr Parrot is a premium oversized streetwear label from Chennai.
+            Heavyweight black tees, a frayed cream patch, red thread, and
+            embroidered quotes. The first drop's designs are shown here as
+            honest concept images while the samples are being made.
           </p>
 
           {/* CTA Buttons */}
